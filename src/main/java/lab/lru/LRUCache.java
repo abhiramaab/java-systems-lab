@@ -14,10 +14,10 @@ import java.util.Map;
 public class LRUCache {
 
     private static class Node {
-        int key;
-        int value;
-        Node prev;
-        Node next;
+       int key;
+       int value;
+       Node prev;
+       Node next;
 
         Node(int key, int value) {
             this.key = key;
